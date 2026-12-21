@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Новое поколение — школа-студия танца в Нижнекамске</title>
+<meta name="description" content="Хип-хоп, дансхолл, брейк-данс, K-pop и другие уличные стили для детей и подростков от 3 до 18 лет. Пять площадок в Нижнекамске, первое занятие бесплатно.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2730%27 height=%2764%27 rx=%276%27 fill=%27%23E8132E%27/%3E%3Crect x=%2734%27 width=%2730%27 height=%2764%27 rx=%276%27 fill=%27%231E3BE0%27/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/dela-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="top" aria-label="Разделы сайта">
+    <a class="mark" href="#top" aria-label="Новое поколение, в начало страницы"><b>Н</b><b>П</b></a>
+    <div class="top-links">
+      <a href="#teams">Команды</a>
+      <a href="#prices">Цены</a>
+      <a href="#event" data-event-link>Афиша</a>
+      <a href="#places">Площадки</a>
+    </div>
+    <a class="top-phone" href="tel:+79196803734">+7 919 680-37-34</a>
+  </nav>
+
+  <div class="hero-stage">
+    <img src="img/yellow-jump.webp" width="1344" height="896" alt="Команда в жёлтых футболках в прыжке на сцене отчётного концерта" fetchpriority="high">
+  </div>
+
+  <div class="hero-body wrap">
+    <p class="hero-kicker">Школа-студия танца, Нижнекамск</p>
+    <h1 class="hero-title" aria-label="Новое поколение"><span class="w" data-jump>Новое</span> <span class="w" data-jump>поколение</span></h1>
+    <div class="hero-foot">
+      <p class="hero-lead">Хип-хоп, дансхолл, брейк-данс, K-pop и ещё десяток уличных стилей. Команды для детей и подростков от 3 до 18 лет на пяти площадках города. Первое занятие бесплатно.</p>
+      <div class="hero-cta">
+        <button class="btn btn-yellow" type="button" data-book>Записаться на пробное</button>
+        <a class="btn btn-ghost" href="#teams">Подобрать команду</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="finder wrap" id="teams" aria-labelledby="teams-h">
+  <div class="sec-head">
+    <h2 id="teams-h">Найдите свою команду</h2>
+    <p>В студии не группы по номерам, а команды с именами. Выберите возраст танцора и удобную площадку, покажем, кто подходит.</p>
+  </div>
+
+  <div class="finder-controls">
+    <fieldset class="ctl">
+      <legend>Сколько лет танцору</legend>
+      <div class="ages" id="ages" role="group"></div>
+    </fieldset>
+    <fieldset class="ctl">
+      <legend>Где удобно заниматься</legend>
+      <div class="chips" id="placeChips" role="group"></div>
+    </fieldset>
+  </div>
+
+  <p class="finder-count" id="finderCount" aria-live="polite"></p>
+  <ul class="team-list" id="teamList"></ul>
+  <p class="finder-note">Расписание собрано из постов студии во ВКонтакте. Время с пометкой «прошлый сезон» администратор подтвердит при записи.</p>
+</section>
+
+<section class="styles" aria-labelledby="styles-h">
+  <div class="wrap">
+    <h2 id="styles-h" class="sr">Направления</h2>
+    <p class="styles-wall" id="stylesWall"></p>
+    <p class="styles-note">В одной команде обычно идёт сразу несколько стилей. С какого начать, подскажет педагог на пробном занятии.</p>
+  </div>
+</section>
+
+<section class="how wrap" aria-labelledby="how-h">
+  <div class="how-text">
+    <h2 id="how-h">Как устроены занятия</h2>
+    <dl class="facts">
+      <div><dt>Первое занятие бесплатно</dt><dd>Приходите посмотреть на команду и педагога, решение примете после.</dd></div>
+      <div><dt>Результат через три месяца</dt><dd>Каждая команда показывает, чему научилась, уже через три месяца после набора.</dd></div>
+      <div><dt>Сцена в первый год</dt><dd>Выступления и отчётный концерт, съёмки клипов и видео. Батлы по желанию.</dd></div>
+      <div><dt>Набор с нуля</dt><dd>Опыт не нужен. Малышам 3–6 лет дают гимнастику в танце и бесплатные занятия «Мама + малыш».</dd></div>
+      <div><dt>Тренинги для подростков</dt><dd>В подростковых командах проводят бесплатные тренинги по адаптации и лидерству.</dd></div>
+      <div><dt>Старшие учат младших</dt><dd>Опытные ученики становятся наставниками и передают младшим то, что умеют сами.</dd></div>
+    </dl>
+  </div>
+  <figure class="how-photo">
+    <img src="img/stage-all.webp" width="1344" height="896" loading="lazy" alt="Весь коллектив студии на сцене отчётного концерта">
+    <blockquote>
+      <p>«Мы — семья, которая растёт вместе, радуется победам и проходит через трудности с верой друг в друга».</p>
+      <cite>Из рассказа студии о себе</cite>
+    </blockquote>
+  </figure>
+</section>
+
+<section class="reel" aria-labelledby="reel-h">
+  <div class="wrap reel-head">
+    <h2 id="reel-h">Отчётный концерт 2026</h2>
+    <a href="https://vk.ru/albums-49072914" target="_blank" rel="noopener">Все альбомы во ВКонтакте</a>
+  </div>
+  <div class="reel-strip" tabindex="0" aria-label="Фотографии с отчётного концерта, листайте в сторону">
+    <img src="img/masks-s.webp" width="672" height="448" loading="lazy" alt="Команда в чёрном и жёлтых масках на сцене">
+    <img src="img/blue-crew-s.webp" width="672" height="448" loading="lazy" alt="Команда в синих футболках танцует на сцене">
+    <img src="img/kids-s.webp" width="672" height="448" loading="lazy" alt="Младшая команда на сцене">
+    <img src="img/black-jerseys-s.webp" width="672" height="448" loading="lazy" alt="Команда в чёрных джерси во время номера">
+    <img src="img/white-pink-s.webp" width="672" height="448" loading="lazy" alt="Танцоры в белом с розовыми повязками">
+    <img src="img/pink-tees-s.webp" width="672" height="448" loading="lazy" alt="Команда в розовых футболках на сцене">
+    <img src="img/blue-pose-s.webp" width="672" height="448" loading="lazy" alt="Команда в синем в финальной позе">
+    <img src="img/duo-black-s.webp" width="672" height="448" loading="lazy" alt="Танцоры в чёрном в номере на полу">
+  </div>
+</section>
+
+<section class="prices wrap" id="prices" aria-labelledby="prices-h">
+  <div class="sec-head">
+    <h2 id="prices-h">Сколько стоит</h2>
+    <p>Оплата за месяц. Пробное занятие в любой команде бесплатное.</p>
+  </div>
+  <div class="prices-grid">
+    <ul class="price-list" id="priceList"></ul>
+    <aside class="promo" id="promo" hidden>
+      <p class="promo-until" id="promoUntil"></p>
+      <h3>Приведи друга и получи скидку 300 ₽</h3>
+      <p>Друг записывается в студию и оплачивает абонемент, вы платите за свой на 300 ₽ меньше. Карточку для акции выдаёт педагог.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="event" id="event" aria-labelledby="event-h" hidden>
+  <div class="wrap">
+    <div class="event-head">
+      <p class="event-date" id="eventDate"></p>
+      <h2 id="event-h">Интенсив для танцоров</h2>
+      <p class="event-place" id="eventPlace"></p>
+    </div>
+    <ol class="event-list" id="eventList"></ol>
+    <div class="event-foot">
+      <p id="eventTier"></p>
+      <button class="btn btn-yellow" type="button" data-book="event">Записаться на интенсив</button>
+    </div>
+  </div>
+</section>
+
+<section class="places wrap" id="places" aria-labelledby="places-h">
+  <div class="sec-head">
+    <h2 id="places-h">Пять площадок в городе</h2>
+    <p>Выбирайте зал ближе к дому или школе. Цвет площадки тот же, что в списке команд.</p>
+  </div>
+  <ul class="place-list" id="placeList"></ul>
+</section>
+
+<section class="appbox wrap" aria-labelledby="app-h">
+  <div>
+    <h2 id="app-h">Расписание в телефоне</h2>
+    <p>Приложение для родителей и танцоров: ближайшее занятие своей команды, абонемент и афиша мастер-классов. Открывается по ссылке, устанавливать ничего не нужно.</p>
+  </div>
+  <a class="btn btn-black" href="app/">Открыть приложение</a>
+</section>
+
+</main>
+
+<footer class="foot" id="contacts">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-title">Запись и вопросы</p>
+      <a class="foot-phone" href="tel:+79196803734">+7 919 680-37-34</a>
+      <p class="foot-sub">Администратор Анжелика. Офис студии: ТЦ «Рамус Молл», 5 этаж, С11, ежедневно с 10 до 21.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://wa.me/79196803734" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://vk.ru/newgeneration_nk" target="_blank" rel="noopener">ВКонтакте</a></li>
+      <li><a href="https://t.me/newgenerationnk" target="_blank" rel="noopener">Telegram-канал</a></li>
+    </ul>
+    <p class="foot-demo">Демонстрационная версия сайта, декабрь 2026. Тексты, цены и расписание взяты из открытых постов студии во ВКонтакте и перед запуском сверяются с администратором.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta" hidden>
+  <button class="btn btn-yellow" type="button" data-book>Записаться на пробное</button>
+</div>
+
+<dialog class="book" id="book" aria-labelledby="book-h">
+  <form method="dialog" class="book-form" id="bookForm" novalidate>
+    <button class="book-close" type="button" id="bookClose" aria-label="Закрыть">×</button>
+    <h2 id="book-h">Запись на пробное</h2>
+    <p class="book-sub" id="bookSub">Бесплатно. Администратор ответит и подтвердит время.</p>
+
+    <label class="fld"><span>Как к вам обращаться</span>
+      <input type="text" name="name" autocomplete="given-name" maxlength="40" placeholder="Имя"></label>
+    <div class="fld-row" id="bookTeamRow">
+      <label class="fld"><span>Возраст танцора</span>
+        <input type="number" name="age" inputmode="numeric" min="3" max="18" placeholder="лет"></label>
+      <label class="fld fld-grow"><span>Команда</span>
+        <select name="team" id="bookTeam"></select></label>
+    </div>
+
+    <div class="book-preview">
+      <p class="book-preview-label">Сообщение администратору</p>
+      <p class="book-text" id="bookText"></p>
+    </div>
+
+    <div class="book-actions">
+      <a class="btn btn-yellow" id="bookWa" href="#" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+      <button class="btn btn-line" type="button" id="bookVk">Скопировать и открыть ВКонтакте</button>
+      <a class="btn btn-line" href="tel:+79196803734">Позвонить</a>
+    </div>
+    <p class="book-note" id="bookNote">Демо-версия: сообщение откроется в вашем мессенджере, отправлять его или нет, решаете вы. После подключения бота заявка будет уходить администратору сама.</p>
+  </form>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
